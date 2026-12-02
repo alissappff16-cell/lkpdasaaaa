@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Voucher - Lembar Jawaban</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SMART VOUCHER</h1>
+    <p>LEMBAR JAWABAN PROYEK JAVASCRIPT</p>
+    <span>Mini ISP School Cashier System</span>
+</header>
+
+<div class="container">
+
+    <section class="identitas">
+        <h2>Identitas Siswa</h2>
+        <p><b>Nama:</b>Alissa Putri</p>
+        <p><b>Kelas:</b>X PPL 1</p>
+        <p><b>Tanggal:</b> 2 Desember 2026</p>
+    </section>
+
+    <section class="aplikasi">
+        <h2>Aplikasi Smart Voucher</h2>
+        <p>
+            Berikut adalah aplikasi kasir mini Smart Voucher
+            yang telah dibuat menggunakan HTML, CSS, dan JavaScript.
+        </p>
+
+        <a href="https://alissappff16-cell.github.io/alissappl/"
+           target="_blank" class="tombol">
+            BUKA APLIKASI SMART VOUCHER ↗
+        </a>
+    </section>
+
+    <section>
+        <h2>1. Hasil Pengujian</h2>
+        <p>Hasil perhitungan berdasarkan empat skenario pengujian.</p>
+
+        <div class="table-wrapper">
+        <table>
+            <tr>
+                <th>Kasus</th>
+                <th>Subtotal</th>
+                <th>Diskon</th>
+                <th>Total</th>
+                <th>Kembalian</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>A</td>
+                <td>Rp10.000</td>
+                <td>Rp500</td>
+                <td>Rp10.500</td>
+                <td>Rp9.500</td>
+                <td>Lulus</td>
+            </tr>
+
+            <tr>
+                <td>B</td>
+                <td>Rp30.000</td>
+                <td>Rp1.500</td>
+                <td>Rp29.500</td>
+                <td>Rp20.500</td>
+                <td>Lulus</td>
+            </tr>
+
+            <tr>
+                <td>C</td>
+                <td>Rp50.000</td>
+                <td>Rp2.500</td>
+                <td>Rp48.500</td>
+                <td>Rp11.500</td>
+                <td>Lulus</td>
+            </tr>
+
+            <tr>
+                <td>D</td>
+                <td>Rp75.000</td>
+                <td>Rp3.750</td>
+                <td>Rp72.250</td>
+                <td>Rp27.750</td>
+                <td>Lulus</td>
+            </tr>
+        </table>
+        <img src="img1.png" width="45%" alt="img1.png">
+        <img src="img2.png" width="20%" alt="img2.png">
+        <img src="img3.png" width="45%" alt="img3.png">
+        <img src="img4.png" width="18%" alt="img4.png">
+        <img src="img5.png" width="45%" alt="img5.png">
+        <img src="img6.png" width="18%" alt="img6.png">
+        <img src="img8.png" width="45%" alt="img8.png">
+        <img src="img7.png" width="18%" alt="img7.png">
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Pertanyaan Refleksi</h2>
+
+        <div class="soal">
+            <h3>1. Mengapa harga voucher sebaiknya menggunakan tipe data number, bukan string?</h3>
+            <p class="jawaban">
+                Karena harga voucher digunakan untuk perhitungan
+                matematika seperti penjumlahan, perkalian, dan pengurangan.
+                Tipe data number memudahkan proses perhitungan.
+            </p>
+        </div>
+
+        <div class="soal">
+            <h3>2. Apa perbedaan let, const, dan var?</h3>
+            <p class="jawaban">
+                Let digunakan untuk membuat variabel yang nilainya bisa
+                diubah. Const digunakan untuk variabel yang tidak bisa
+                diberi nilai ulang. Var merupakan cara lama untuk
+                mendeklarasikan variabel dalam JavaScript.
+            </p>
+        </div>
+
+        <div class="soal">
+            <h3>3. Apa yang terjadi jika hasil prompt() langsung dikalikan tanpa konversi tipe data?</h3>
+            <p class="jawaban">
+                Prompt() menghasilkan data string. Jika langsung dikalikan
+                dengan operator *, JavaScript biasanya otomatis mengubah
+                string angka menjadi number. Namun, konversi menggunakan
+                Number() lebih baik agar tipe datanya jelas.
+            </p>
+        </div>
+
+        <div class="soal">
+            <h3>4. Mengapa trim() berguna untuk mengolah nama pelanggan?</h3>
+            <p class="jawaban">
+                Karena trim() berfungsi menghapus spasi yang ada di awal
+                dan akhir teks sehingga nama pelanggan menjadi lebih rapi.
+            </p>
+        </div>
+
+        <div class="soal">
+            <h3>5. Apa perbedaan toUpperCase() dan toLowerCase()?</h3>
+            <p class="jawaban">
+                ToUpperCase() digunakan untuk mengubah semua huruf menjadi
+                huruf kapital, sedangkan toLowerCase() digunakan untuk
+                mengubah semua huruf menjadi huruf kecil.
+            </p>
+        </div>
+
+        <div class="soal">
+            <h3>6. Bagaimana menghitung diskon 5% menggunakan JavaScript?</h3>
+            <p class="jawaban">
+                Diskon dihitung dengan mengalikan subtotal dengan 5 lalu
+                membaginya dengan 100. Contoh: diskon = subtotal * 5 / 100.
+            </p>
+        </div>
+
+        <div class="soal">
+            <h3>7. Apa perbedaan operator + untuk string dan number?</h3>
+            <p class="jawaban">
+                Jika digunakan pada string, operator + berfungsi
+                menggabungkan teks. Jika digunakan pada number,
+                operator + berfungsi menjumlahkan angka.
+            </p>
+        </div>
+
+        <div class="soal">
+            <h3>8. Mengapa kode JavaScript sebaiknya dipisahkan ke file eksternal?</h3>
+            <p class="jawaban">
+                Agar kode HTML, CSS, dan JavaScript lebih teratur,
+                mudah dibaca, mudah diperbaiki, dan lebih mudah dikelola.
+            </p>
+        </div>
+
+        <div class="soal">
+            <h3>9. Apa fungsi console.log() dalam proses debugging?</h3>
+            <p class="jawaban">
+                Console.log() digunakan untuk menampilkan informasi atau
+                nilai variabel di console sehingga programmer dapat
+                memeriksa dan menemukan kesalahan pada program.
+            </p>
+        </div>
+
+        <div class="soal">
+            <h3>10. Jika jumlah voucher berubah dari 3 menjadi 10, bagian mana dari program yang harus berubah?</h3>
+            <p class="jawaban">
+                Bagian variabel jumlah voucher atau nilai input jumlah
+                pembelian harus diubah menjadi 10 agar subtotal,
+                diskon, total pembayaran, dan kembalian dihitung ulang.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>3. Checklist Pengumpulan</h2>
+
+        <p class="check">☑ Folder proyek smart-voucher</p>
+        <p class="check">☑ File index.html, style.css, dan script.js</p>
+        <p class="check">☑ Screenshot tampilan aplikasi</p>
+        <p class="check">☑ Screenshot hasil perhitungan console</p>
+        <p class="check">☑ Screenshot empat skenario pengujian</p>
+        <p class="check">☑ Penjelasan minimal lima bagian kode</p>
+    </section>
+
+    <section class="kesimpulan">
+        <h2>4. Kesimpulan</h2>
+        <p>
+            Melalui proyek Smart Voucher, kita dapat memahami penggunaan
+            JavaScript dalam membuat aplikasi kasir sederhana.
+            Kita belajar menggunakan variabel, tipe data, manipulasi
+            string, operator aritmatika, serta menampilkan hasil
+            perhitungan secara otomatis. Proyek ini juga melatih
+            kemampuan berpikir logis dan memahami dasar pemrograman.
+        </p>
+    </section>
+
+    <footer>
+        <h3>SMART VOUCHER</h3>
+        <p>Belajar Coding • Berpikir Logis • Berkarya Digital</p>
+        <p>© 2026 Proyek JavaScript</p>
+    </footer>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,186 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff0f5;
+    color: #59404b;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #f7a8c4, #e875a4);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 12px;
+    letter-spacing: 2px;
+}
+
+header span {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* SECTION */
+section {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(220, 100, 150, 0.10);
+}
+
+h2 {
+    color: #d6538b;
+    margin-bottom: 20px;
+    border-left: 5px solid #ed8bb3;
+    padding-left: 12px;
+}
+
+/* IDENTITAS */
+.identitas p {
+    padding: 10px 0;
+    border-bottom: 1px solid #f9dce8;
+}
+
+/* APLIKASI */
+.aplikasi {
+    text-align: center;
+    background: #ffe4ee;
+}
+
+.aplikasi p {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.tombol {
+    display: inline-block;
+    background: #e875a4;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tombol:hover {
+    background: #cf4f85;
+    transform: translateY(-3px);
+}
+
+/* TABEL */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #f5cbdc;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #f8b5d0;
+    color: #78364f;
+}
+
+td {
+    background: #fffafd;
+}
+
+/* JAWABAN */
+.soal {
+    padding: 18px;
+    background: #fff5f9;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #f8d6e4;
+}
+
+.soal h3 {
+    font-size: 15px;
+    color: #c94e83;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.jawaban {
+    background: white;
+    padding: 13px;
+    border-radius: 8px;
+    line-height: 1.8;
+    border-left: 4px solid #e875a4;
+}
+
+/* CHECKLIST */
+.check {
+    display: block;
+    margin: 15px 0;
+    color: #684b59;
+}
+
+/* KESIMPULAN */
+.kesimpulan {
+    line-height: 1.8;
+}
+
+.kesimpulan p {
+    background: #fff0f6;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #a76c86;
+}
+
+footer h3 {
+    color: #d6538b;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
